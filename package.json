@@ -1,0 +1,37 @@
+{
+  "name": "email-subscription-module",
+  "version": "1.0.0",
+  "description": "Secure email subscription/unsubscribe infrastructure for Next.js with Resend",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "email:dev": "email dev --dir emails"
+  },
+  "dependencies": {
+    "@react-email/components": "^1.0.3",
+    "@react-email/render": "^2.0.1",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-email": "^5.1.1",
+    "resend": "^6.6.0",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "email",
+    "subscription",
+    "newsletter",
+    "resend",
+    "next.js",
+    "react"
+  ]
+}
